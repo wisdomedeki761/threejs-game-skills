@@ -7,6 +7,8 @@ import sys
 from pathlib import Path
 
 
+import utils.transport
+import utils.session
 def main(argv: list[str]) -> int:
     failed = False
     for raw_path in argv:
